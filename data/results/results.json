@@ -1,0 +1,1127 @@
+{
+ "confidential_check": [
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "ROBOTICS",
+   "national": 1193,
+   "disclosed_sum": 1193,
+   "residual": 0,
+   "n_c": 0,
+   "residual_per_c": NaN
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "MAC_ROB_PPP",
+   "national": 911,
+   "disclosed_sum": 911,
+   "residual": 0,
+   "n_c": 0,
+   "residual_per_c": NaN
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "BAND_SPRAY_PPP",
+   "national": 420,
+   "disclosed_sum": 414,
+   "residual": 6,
+   "n_c": 3,
+   "residual_per_c": 2.0
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "VAR_RATE_TECH",
+   "national": 391,
+   "disclosed_sum": 390,
+   "residual": 1,
+   "n_c": 1,
+   "residual_per_c": 1.0
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "PREC_MON_CROPS",
+   "national": 888,
+   "disclosed_sum": 888,
+   "residual": 0,
+   "n_c": 0,
+   "residual_per_c": NaN
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "SOIL_ANALYSIS",
+   "national": 349,
+   "disclosed_sum": 342,
+   "residual": 7,
+   "n_c": 4,
+   "residual_per_c": 1.75
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "MON_ANIMALS",
+   "national": 198,
+   "disclosed_sum": 192,
+   "residual": 6,
+   "n_c": 5,
+   "residual_per_c": 1.2
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "AUTO_FEED_SYS",
+   "national": 367,
+   "disclosed_sum": 361,
+   "residual": 6,
+   "n_c": 4,
+   "residual_per_c": 1.5
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "AUTO_REG_CLIMATE",
+   "national": 354,
+   "disclosed_sum": 349,
+   "residual": 5,
+   "n_c": 4,
+   "residual_per_c": 1.25
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "tech": "MILK_ROBOTS",
+   "national": 74,
+   "disclosed_sum": 64,
+   "residual": 10,
+   "n_c": 14,
+   "residual_per_c": 0.71
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "ROBOTICS",
+   "national": 643,
+   "disclosed_sum": 636,
+   "residual": 7,
+   "n_c": 2,
+   "residual_per_c": 3.5
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "MAC_ROB_PPP",
+   "national": 494,
+   "disclosed_sum": 489,
+   "residual": 5,
+   "n_c": 3,
+   "residual_per_c": 1.67
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "BAND_SPRAY_PPP",
+   "national": 220,
+   "disclosed_sum": 207,
+   "residual": 13,
+   "n_c": 8,
+   "residual_per_c": 1.62
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "VAR_RATE_TECH",
+   "national": 161,
+   "disclosed_sum": 150,
+   "residual": 11,
+   "n_c": 9,
+   "residual_per_c": 1.22
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "PREC_MON_CROPS",
+   "national": 414,
+   "disclosed_sum": 409,
+   "residual": 5,
+   "n_c": 3,
+   "residual_per_c": 1.67
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "SOIL_ANALYSIS",
+   "national": 147,
+   "disclosed_sum": 139,
+   "residual": 8,
+   "n_c": 9,
+   "residual_per_c": 0.89
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "MON_ANIMALS",
+   "national": 40,
+   "disclosed_sum": 11,
+   "residual": 29,
+   "n_c": 22,
+   "residual_per_c": 1.32
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "AUTO_FEED_SYS",
+   "national": 78,
+   "disclosed_sum": 52,
+   "residual": 26,
+   "n_c": 16,
+   "residual_per_c": 1.62
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "AUTO_REG_CLIMATE",
+   "national": 68,
+   "disclosed_sum": 44,
+   "residual": 24,
+   "n_c": 17,
+   "residual_per_c": 1.41
+  },
+  {
+   "farm_type": "PRIVATE",
+   "tech": "MILK_ROBOTS",
+   "national": 28,
+   "disclosed_sum": 6,
+   "residual": 22,
+   "n_c": 23,
+   "residual_per_c": 0.96
+  }
+ ],
+ "denominator_imputed": [
+  {
+   "farm_type": "ENTERPRISES",
+   "region": "Закарпатська",
+   "value": 124
+  },
+  {
+   "farm_type": "ENTERPRISES",
+   "region": "Луганська",
+   "value": 2
+  },
+  {
+   "farm_type": "PRIVATE",
+   "region": "Луганська",
+   "value": 0
+  }
+ ],
+ "oblasts_n": 23,
+ "excluded": [
+  "Автономна Республіка Крим",
+  "Київ",
+  "Луганська",
+  "Севастополь"
+ ],
+ "oblasts_where_tech_leads": {
+  "ROBOTICS": 18,
+  "PREC_MON_CROPS": 4,
+  "SOIL_ANALYSIS": 1
+ },
+ "coverage_23_vs_national": {
+  "ROBOTICS": {
+   "sum23": 1174,
+   "national": 1193,
+   "share23": 3.89,
+   "share_national_D1": 3.95
+  },
+  "MAC_ROB_PPP": {
+   "sum23": 898,
+   "national": 911,
+   "share23": 2.98,
+   "share_national_D1": 3.02
+  },
+  "BAND_SPRAY_PPP": {
+   "sum23": 411,
+   "national": 420,
+   "share23": 1.36,
+   "share_national_D1": 1.39
+  },
+  "VAR_RATE_TECH": {
+   "sum23": 383,
+   "national": 391,
+   "share23": 1.27,
+   "share_national_D1": 1.29
+  },
+  "PREC_MON_CROPS": {
+   "sum23": 868,
+   "national": 888,
+   "share23": 2.88,
+   "share_national_D1": 2.94
+  },
+  "SOIL_ANALYSIS": {
+   "sum23": 341,
+   "national": 349,
+   "share23": 1.13,
+   "share_national_D1": 1.16
+  },
+  "MON_ANIMALS": {
+   "sum23": 194,
+   "national": 198,
+   "share23": 0.64,
+   "share_national_D1": 0.66
+  },
+  "AUTO_FEED_SYS": {
+   "sum23": 361,
+   "national": 367,
+   "share23": 1.2,
+   "share_national_D1": 1.22
+  },
+  "AUTO_REG_CLIMATE": {
+   "sum23": 348,
+   "national": 354,
+   "share23": 1.15,
+   "share_national_D1": 1.17
+  },
+  "MILK_ROBOTS": {
+   "sum23": 73,
+   "national": 74,
+   "share23": 0.24,
+   "share_national_D1": 0.25
+  }
+ },
+ "inequality": [
+  {
+   "tech": "ROBOTICS",
+   "tech_uk": "Робототехніка для точного землеробства",
+   "users_23": 1174,
+   "share_23_pct": 3.89,
+   "min_pct": 1.68,
+   "max_pct": 6.92,
+   "max_region": "Тернопільська",
+   "cv": 0.3,
+   "gini": 0.164,
+   "hoover": 0.095,
+   "hhi_users": 0.063,
+   "top5_users_share": 0.424,
+   "small_regions_lt4": 0
+  },
+  {
+   "tech": "MAC_ROB_PPP",
+   "tech_uk": "Роботи для засобів захисту рослин",
+   "users_23": 898,
+   "share_23_pct": 2.98,
+   "min_pct": 1.68,
+   "max_pct": 5.77,
+   "max_region": "Тернопільська",
+   "cv": 0.33,
+   "gini": 0.178,
+   "hoover": 0.108,
+   "hhi_users": 0.061,
+   "top5_users_share": 0.415,
+   "small_regions_lt4": 0
+  },
+  {
+   "tech": "BAND_SPRAY_PPP",
+   "tech_uk": "Стрічкове внесення ЗЗР",
+   "users_23": 411,
+   "share_23_pct": 1.36,
+   "min_pct": 0.26,
+   "max_pct": 3.79,
+   "max_region": "Чернівецька",
+   "cv": 0.49,
+   "gini": 0.256,
+   "hoover": 0.144,
+   "hhi_users": 0.062,
+   "top5_users_share": 0.406,
+   "small_regions_lt4": 3
+  },
+  {
+   "tech": "VAR_RATE_TECH",
+   "tech_uk": "Технологія змінних норм",
+   "users_23": 383,
+   "share_23_pct": 1.27,
+   "min_pct": 0.51,
+   "max_pct": 3.21,
+   "max_region": "Чернівецька",
+   "cv": 0.48,
+   "gini": 0.253,
+   "hoover": 0.158,
+   "hhi_users": 0.061,
+   "top5_users_share": 0.428,
+   "small_regions_lt4": 1
+  },
+  {
+   "tech": "PREC_MON_CROPS",
+   "tech_uk": "Моніторинг посівів",
+   "users_23": 868,
+   "share_23_pct": 2.88,
+   "min_pct": 1.82,
+   "max_pct": 5.54,
+   "max_region": "Чернівецька",
+   "cv": 0.28,
+   "gini": 0.151,
+   "hoover": 0.092,
+   "hhi_users": 0.061,
+   "top5_users_share": 0.414,
+   "small_regions_lt4": 0
+  },
+  {
+   "tech": "SOIL_ANALYSIS",
+   "tech_uk": "Аналіз ґрунту",
+   "users_23": 341,
+   "share_23_pct": 1.13,
+   "min_pct": 0.38,
+   "max_pct": 3.21,
+   "max_region": "Чернівецька",
+   "cv": 0.52,
+   "gini": 0.277,
+   "hoover": 0.213,
+   "hhi_users": 0.062,
+   "top5_users_share": 0.428,
+   "small_regions_lt4": 4
+  },
+  {
+   "tech": "MON_ANIMALS",
+   "tech_uk": "Моніторинг здоров'я тварин",
+   "users_23": 194,
+   "share_23_pct": 0.64,
+   "min_pct": 0.06,
+   "max_pct": 4.08,
+   "max_region": "Чернівецька",
+   "cv": 0.93,
+   "gini": 0.428,
+   "hoover": 0.31,
+   "hhi_users": 0.059,
+   "top5_users_share": 0.397,
+   "small_regions_lt4": 5
+  },
+  {
+   "tech": "AUTO_FEED_SYS",
+   "tech_uk": "Автоматичне годування",
+   "users_23": 361,
+   "share_23_pct": 1.2,
+   "min_pct": 0.3,
+   "max_pct": 5.07,
+   "max_region": "Львівська",
+   "cv": 0.86,
+   "gini": 0.426,
+   "hoover": 0.319,
+   "hhi_users": 0.065,
+   "top5_users_share": 0.421,
+   "small_regions_lt4": 4
+  },
+  {
+   "tech": "AUTO_REG_CLIMATE",
+   "tech_uk": "Регулювання мікроклімату",
+   "users_23": 348,
+   "share_23_pct": 1.15,
+   "min_pct": 0.24,
+   "max_pct": 5.25,
+   "max_region": "Чернівецька",
+   "cv": 0.91,
+   "gini": 0.457,
+   "hoover": 0.355,
+   "hhi_users": 0.066,
+   "top5_users_share": 0.434,
+   "small_regions_lt4": 4
+  },
+  {
+   "tech": "MILK_ROBOTS",
+   "tech_uk": "Доїльні роботи",
+   "users_23": 73,
+   "share_23_pct": 0.24,
+   "min_pct": 0.02,
+   "max_pct": 2.62,
+   "max_region": "Чернівецька",
+   "cv": 1.43,
+   "gini": 0.541,
+   "hoover": 0.422,
+   "hhi_users": 0.085,
+   "top5_users_share": 0.546,
+   "small_regions_lt4": 13
+  }
+ ],
+ "hhi_enterprises": 0.067,
+ "top5_enterprises_share": 0.478,
+ "inequality_sensitivity_c": {
+  "1": {
+   "ROBOTICS": {
+    "cv": 0.3,
+    "gini": 0.164,
+    "hoover": 0.095
+   },
+   "MAC_ROB_PPP": {
+    "cv": 0.33,
+    "gini": 0.178,
+    "hoover": 0.108
+   },
+   "BAND_SPRAY_PPP": {
+    "cv": 0.53,
+    "gini": 0.279,
+    "hoover": 0.148
+   },
+   "VAR_RATE_TECH": {
+    "cv": 0.48,
+    "gini": 0.253,
+    "hoover": 0.158
+   },
+   "PREC_MON_CROPS": {
+    "cv": 0.28,
+    "gini": 0.151,
+    "hoover": 0.092
+   },
+   "SOIL_ANALYSIS": {
+    "cv": 0.58,
+    "gini": 0.313,
+    "hoover": 0.218
+   },
+   "MON_ANIMALS": {
+    "cv": 0.96,
+    "gini": 0.439,
+    "hoover": 0.313
+   },
+   "AUTO_FEED_SYS": {
+    "cv": 0.91,
+    "gini": 0.448,
+    "hoover": 0.323
+   },
+   "AUTO_REG_CLIMATE": {
+    "cv": 0.93,
+    "gini": 0.468,
+    "hoover": 0.357
+   },
+   "MILK_ROBOTS": {
+    "cv": 1.3,
+    "gini": 0.51,
+    "hoover": 0.393
+   }
+  },
+  "3": {
+   "ROBOTICS": {
+    "cv": 0.3,
+    "gini": 0.164,
+    "hoover": 0.095
+   },
+   "MAC_ROB_PPP": {
+    "cv": 0.33,
+    "gini": 0.178,
+    "hoover": 0.108
+   },
+   "BAND_SPRAY_PPP": {
+    "cv": 0.48,
+    "gini": 0.254,
+    "hoover": 0.142
+   },
+   "VAR_RATE_TECH": {
+    "cv": 0.46,
+    "gini": 0.249,
+    "hoover": 0.158
+   },
+   "PREC_MON_CROPS": {
+    "cv": 0.28,
+    "gini": 0.151,
+    "hoover": 0.092
+   },
+   "SOIL_ANALYSIS": {
+    "cv": 0.49,
+    "gini": 0.263,
+    "hoover": 0.211
+   },
+   "MON_ANIMALS": {
+    "cv": 0.83,
+    "gini": 0.409,
+    "hoover": 0.305
+   },
+   "AUTO_FEED_SYS": {
+    "cv": 0.78,
+    "gini": 0.393,
+    "hoover": 0.314
+   },
+   "AUTO_REG_CLIMATE": {
+    "cv": 0.81,
+    "gini": 0.414,
+    "hoover": 0.349
+   },
+   "MILK_ROBOTS": {
+    "cv": 1.04,
+    "gini": 0.474,
+    "hoover": 0.314
+   }
+  }
+ },
+ "farm_gap_23": {
+  "ROBOTICS": {
+   "farms_pct": 3.23,
+   "other_pct": 5.16,
+   "ratio_other_to_farms": 1.6
+  },
+  "MAC_ROB_PPP": {
+   "farms_pct": 2.48,
+   "other_pct": 3.94,
+   "ratio_other_to_farms": 1.59
+  },
+  "BAND_SPRAY_PPP": {
+   "farms_pct": 1.1,
+   "other_pct": 1.87,
+   "ratio_other_to_farms": 1.7
+  },
+  "VAR_RATE_TECH": {
+   "farms_pct": 0.8,
+   "other_pct": 2.17,
+   "ratio_other_to_farms": 2.7
+  },
+  "PREC_MON_CROPS": {
+   "farms_pct": 2.07,
+   "other_pct": 4.43,
+   "ratio_other_to_farms": 2.14
+  },
+  "SOIL_ANALYSIS": {
+   "farms_pct": 0.73,
+   "other_pct": 1.89,
+   "ratio_other_to_farms": 2.58
+  }
+ },
+ "farms_share_of_enterprises_23": 65.9,
+ "farm_gap_regions": {
+  "median_ratio": 1.71,
+  "regions_ratio_gt1": 22,
+  "min": 0.75,
+  "min_region": "Івано-Франківська",
+  "max": 3.39,
+  "max_region": "Житомирська"
+ },
+ "farm_gap_wilcoxon": {
+  "stat": 6.0,
+  "p": 0.0
+ },
+ "cluster_diagnostics": {
+  "9tech_k2": {
+   "silhouette": 0.472,
+   "ari_kmeans": 0.31,
+   "ari_mc_median": 0.165,
+   "ari_mc_p10": -0.064,
+   "sizes": [
+    21,
+    2
+   ]
+  },
+  "9tech_k3": {
+   "silhouette": 0.278,
+   "ari_kmeans": 0.588,
+   "ari_mc_median": 0.839,
+   "ari_mc_p10": 0.277,
+   "sizes": [
+    13,
+    8,
+    2
+   ]
+  },
+  "9tech_k4": {
+   "silhouette": 0.273,
+   "ari_kmeans": 0.592,
+   "ari_mc_median": 0.702,
+   "ari_mc_p10": 0.357,
+   "sizes": [
+    13,
+    7,
+    2,
+    1
+   ]
+  },
+  "9tech_k5": {
+   "silhouette": 0.197,
+   "ari_kmeans": 0.547,
+   "ari_mc_median": 0.732,
+   "ari_mc_p10": 0.558,
+   "sizes": [
+    7,
+    7,
+    6,
+    2,
+    1
+   ]
+  },
+  "10tech_k2": {
+   "silhouette": 0.446,
+   "ari_kmeans": 1.0,
+   "ari_mc_median": 1.0,
+   "ari_mc_p10": 1.0,
+   "sizes": [
+    20,
+    3
+   ]
+  },
+  "10tech_k3": {
+   "silhouette": 0.267,
+   "ari_kmeans": 0.482,
+   "ari_mc_median": 0.843,
+   "ari_mc_p10": 0.619,
+   "sizes": [
+    13,
+    7,
+    3
+   ]
+  },
+  "10tech_k4": {
+   "silhouette": 0.261,
+   "ari_kmeans": 0.605,
+   "ari_mc_median": 0.757,
+   "ari_mc_p10": 0.474,
+   "sizes": [
+    13,
+    6,
+    3,
+    1
+   ]
+  },
+  "10tech_k5": {
+   "silhouette": 0.2,
+   "ari_kmeans": 0.908,
+   "ari_mc_median": 0.589,
+   "ari_mc_p10": 0.521,
+   "sizes": [
+    7,
+    6,
+    6,
+    3,
+    1
+   ]
+  },
+  "crop6_k2": {
+   "silhouette": 0.31,
+   "ari_kmeans": 0.826,
+   "ari_mc_median": 0.826,
+   "ari_mc_p10": 0.668,
+   "sizes": [
+    13,
+    10
+   ]
+  },
+  "crop6_k3": {
+   "silhouette": 0.275,
+   "ari_kmeans": 1.0,
+   "ari_mc_median": 0.837,
+   "ari_mc_p10": 0.69,
+   "sizes": [
+    13,
+    8,
+    2
+   ]
+  },
+  "crop6_k4": {
+   "silhouette": 0.271,
+   "ari_kmeans": 1.0,
+   "ari_mc_median": 0.839,
+   "ari_mc_p10": 0.567,
+   "sizes": [
+    12,
+    8,
+    2,
+    1
+   ]
+  },
+  "crop6_k5": {
+   "silhouette": 0.203,
+   "ari_kmeans": 0.654,
+   "ari_mc_median": 0.622,
+   "ari_mc_p10": 0.452,
+   "sizes": [
+    10,
+    8,
+    2,
+    2,
+    1
+   ]
+  }
+ },
+ "k_used": 3,
+ "ari_ward_vs_kmeans": 0.588,
+ "ari_leave_one_tech_out": {
+  "min": 0.352,
+  "median": 0.698
+ },
+ "ari_mc_c_allocation": {
+  "median": 0.839,
+  "p10": 0.277,
+  "share_identical": 0.321
+ },
+ "ari_c_1": 1.0,
+ "ari_c_3": 0.839,
+ "bootstrap_coclustering_within_mean": 0.775,
+ "cluster_member_stability": {
+  "Івано-Франківська": 0.77,
+  "Волинська": 0.7,
+  "Вінницька": 0.76,
+  "Дніпропетровська": 0.92,
+  "Донецька": 0.74,
+  "Житомирська": 0.77,
+  "Закарпатська": 0.79,
+  "Запорізька": 0.92,
+  "Київська": 0.78,
+  "Кіровоградська": 0.93,
+  "Львівська": 0.51,
+  "Миколаївська": 0.91,
+  "Одеська": 0.9,
+  "Полтавська": 0.93,
+  "Рівненська": 0.77,
+  "Сумська": 0.57,
+  "Тернопільська": 1.0,
+  "Харківська": 0.81,
+  "Херсонська": 0.78,
+  "Хмельницька": 0.84,
+  "Черкаська": 0.65,
+  "Чернівецька": 1.0,
+  "Чернігівська": 0.79
+ },
+ "correlations": [
+  {
+   "y": "crop_index",
+   "x": "large_1000ha_pct",
+   "n": 23,
+   "rho": 0.074,
+   "p": 0.7368,
+   "q_bh": 0.7368
+  },
+  {
+   "y": "crop_index",
+   "x": "small_lt50ha_pct",
+   "n": 23,
+   "rho": -0.122,
+   "p": 0.5806,
+   "q_bh": 0.7368
+  },
+  {
+   "y": "crop_index",
+   "x": "tractors_per_ent",
+   "n": 23,
+   "rho": 0.287,
+   "p": 0.185,
+   "q_bh": 0.443
+  },
+  {
+   "y": "crop_index",
+   "x": "tractors_100hp_pct",
+   "n": 23,
+   "rho": 0.252,
+   "p": 0.2461,
+   "q_bh": 0.443
+  },
+  {
+   "y": "crop_index",
+   "x": "feed_distr_per_100_tractors",
+   "n": 22,
+   "rho": 0.44,
+   "p": 0.0405,
+   "q_bh": 0.2308
+  },
+  {
+   "y": "crop_index",
+   "x": "farms_pct",
+   "n": 23,
+   "rho": -0.411,
+   "p": 0.0513,
+   "q_bh": 0.2308
+  },
+  {
+   "y": "crop_index",
+   "x": "labour_prod_2025",
+   "n": 23,
+   "rho": 0.22,
+   "p": 0.3123,
+   "q_bh": 0.4684
+  },
+  {
+   "y": "crop_index",
+   "x": "capinv_per_ent_2023_25",
+   "n": 21,
+   "rho": 0.279,
+   "p": 0.2203,
+   "q_bh": 0.443
+  },
+  {
+   "y": "crop_index",
+   "x": "war_intensity",
+   "n": 23,
+   "rho": -0.082,
+   "p": 0.7083,
+   "q_bh": 0.7368
+  },
+  {
+   "y": "live_index",
+   "x": "large_1000ha_pct",
+   "n": 23,
+   "rho": -0.144,
+   "p": 0.5113,
+   "q_bh": 0.6574
+  },
+  {
+   "y": "live_index",
+   "x": "small_lt50ha_pct",
+   "n": 23,
+   "rho": 0.101,
+   "p": 0.6472,
+   "q_bh": 0.7281
+  },
+  {
+   "y": "live_index",
+   "x": "tractors_per_ent",
+   "n": 23,
+   "rho": 0.015,
+   "p": 0.9465,
+   "q_bh": 0.9465
+  },
+  {
+   "y": "live_index",
+   "x": "tractors_100hp_pct",
+   "n": 23,
+   "rho": 0.344,
+   "p": 0.1081,
+   "q_bh": 0.1621
+  },
+  {
+   "y": "live_index",
+   "x": "feed_distr_per_100_tractors",
+   "n": 22,
+   "rho": 0.567,
+   "p": 0.0059,
+   "q_bh": 0.0369
+  },
+  {
+   "y": "live_index",
+   "x": "farms_pct",
+   "n": 23,
+   "rho": -0.38,
+   "p": 0.0733,
+   "q_bh": 0.1319
+  },
+  {
+   "y": "live_index",
+   "x": "labour_prod_2025",
+   "n": 23,
+   "rho": 0.513,
+   "p": 0.0123,
+   "q_bh": 0.0369
+  },
+  {
+   "y": "live_index",
+   "x": "capinv_per_ent_2023_25",
+   "n": 21,
+   "rho": 0.549,
+   "p": 0.0099,
+   "q_bh": 0.0369
+  },
+  {
+   "y": "live_index",
+   "x": "war_intensity",
+   "n": 23,
+   "rho": -0.399,
+   "p": 0.0596,
+   "q_bh": 0.1319
+  }
+ ],
+ "frontline_test": {
+  "crop_index": {
+   "frontline_median": 1.03,
+   "rear_median": 1.06,
+   "n_front": 8,
+   "n_rear": 15,
+   "U": 48.0,
+   "p": 0.4664,
+   "p_without_chernihiv": 0.2223
+  },
+  "live_index": {
+   "frontline_median": 0.82,
+   "rear_median": 1.39,
+   "n_front": 8,
+   "n_rear": 15,
+   "U": 28.0,
+   "p": 0.0401,
+   "p_without_chernihiv": 0.0076
+  }
+ },
+ "rank_ols_crop": {
+  "beta": {
+   "const": 10.9,
+   "large_1000ha_pct": -0.319,
+   "tractors_per_ent": 0.622,
+   "war_intensity": -0.211
+  },
+  "r2": 0.169
+ },
+ "partial": {
+  "live~war|feed": {
+   "r_partial": -0.29,
+   "p": 0.2021,
+   "n": 22
+  },
+  "live~feed|war": {
+   "r_partial": 0.524,
+   "p": 0.0149,
+   "n": 22
+  },
+  "live~capinv|feed": {
+   "r_partial": 0.26,
+   "p": 0.2825,
+   "n": 20
+  },
+  "crop~farms|feed": {
+   "r_partial": -0.323,
+   "p": 0.1526,
+   "n": 22
+  },
+  "war~feed": {
+   "rho": -0.2643,
+   "p": 0.2347
+  }
+ },
+ "livestock_denominator_sensitivity": {
+  "denominator_year": 2024,
+  "oblasts_n": 21,
+  "excluded_hidden_denominator": [
+   "Донецька",
+   "Херсонська"
+  ],
+  "livestock_enterprises_21": 2059,
+  "national": 2070,
+  "tech": {
+   "MON_ANIMALS": {
+    "share_21_pct": 9.31,
+    "cv": 0.74,
+    "gini": 0.311
+   },
+   "AUTO_FEED_SYS": {
+    "share_21_pct": 17.39,
+    "cv": 0.59,
+    "gini": 0.291
+   },
+   "AUTO_REG_CLIMATE": {
+    "share_21_pct": 16.78,
+    "cv": 0.64,
+    "gini": 0.313
+   },
+   "MILK_ROBOTS": {
+    "share_21_pct": 3.49,
+    "cv": 1.3,
+    "gini": 0.534
+   }
+  },
+  "crop_gini_same_21": {
+   "ROBOTICS": 0.162,
+   "MAC_ROB_PPP": 0.178,
+   "BAND_SPRAY_PPP": 0.265,
+   "VAR_RATE_TECH": 0.246,
+   "PREC_MON_CROPS": 0.152,
+   "SOIL_ANALYSIS": 0.276
+  },
+  "crop_cv_same_21": {
+   "ROBOTICS": 0.3,
+   "MAC_ROB_PPP": 0.33,
+   "BAND_SPRAY_PPP": 0.52,
+   "VAR_RATE_TECH": 0.48,
+   "PREC_MON_CROPS": 0.28,
+   "SOIL_ANALYSIS": 0.52
+  },
+  "main_live_gini_same_21": {
+   "MON_ANIMALS": 0.435,
+   "AUTO_FEED_SYS": 0.421,
+   "AUTO_REG_CLIMATE": 0.448,
+   "MILK_ROBOTS": 0.567
+  },
+  "rho_alt_vs_main": 0.43,
+  "livestock_ent_pct_of_land_ent": {
+   "min": 2.0,
+   "max": 29.8
+  },
+  "rho_feed_distr_per_100_tractors": {
+   "rho": 0.505,
+   "p": 0.0195,
+   "n": 21
+  },
+  "rho_war_intensity": {
+   "rho": 0.116,
+   "p": 0.6178,
+   "n": 21
+  },
+  "rho_labour_prod_2025": {
+   "rho": 0.422,
+   "p": 0.0567,
+   "n": 21
+  },
+  "rho_capinv_per_ent_2023_25": {
+   "rho": 0.067,
+   "p": 0.7863,
+   "n": 19
+  },
+  "rho_farms_pct": {
+   "rho": -0.186,
+   "p": 0.4203,
+   "n": 21
+  },
+  "frontline_test": {
+   "n_front": 6,
+   "frontline_median": 0.86,
+   "rear_median": 0.87,
+   "p": 0.6768,
+   "main_index_same_21_p": 0.0796,
+   "main_index_same_21_frontline_median": 0.65,
+   "main_index_same_21_rear_median": 1.39,
+   "livestock_ent_pct_frontline_median": 4.9,
+   "livestock_ent_pct_rear_median": 11.0
+  },
+  "partial_war|feed": {
+   "r_partial": 0.276,
+   "p": 0.2394,
+   "n": 21
+  },
+  "top3": {
+   "Чернівецька": 4.11,
+   "Тернопільська": 2.13,
+   "Львівська": 1.48
+  }
+ },
+ "clusters": [
+  {
+   "cluster": 1,
+   "regions": 2,
+   "enterprises": 1123.0,
+   "ROBOTICS": 6.38,
+   "MAC_ROB_PPP": 5.51,
+   "BAND_SPRAY_PPP": 3.18,
+   "VAR_RATE_TECH": 2.89,
+   "PREC_MON_CROPS": 4.95,
+   "SOIL_ANALYSIS": 2.82,
+   "MON_ANIMALS": 3.26,
+   "AUTO_FEED_SYS": 4.64,
+   "AUTO_REG_CLIMATE": 4.8,
+   "MILK_ROBOTS": 1.63,
+   "large_1000ha_pct": 12.83,
+   "tractors_per_ent": 3.5,
+   "feed_distr_per_100_tractors": 32.14,
+   "frontline": 0,
+   "members": "Тернопільська, Чернівецька"
+  },
+  {
+   "cluster": 2,
+   "regions": 13,
+   "enterprises": 13632.0,
+   "ROBOTICS": 4.44,
+   "MAC_ROB_PPP": 3.31,
+   "BAND_SPRAY_PPP": 1.59,
+   "VAR_RATE_TECH": 1.45,
+   "PREC_MON_CROPS": 3.03,
+   "SOIL_ANALYSIS": 1.35,
+   "MON_ANIMALS": 0.97,
+   "AUTO_FEED_SYS": 1.49,
+   "AUTO_REG_CLIMATE": 1.49,
+   "MILK_ROBOTS": 0.4,
+   "large_1000ha_pct": 17.02,
+   "tractors_per_ent": 3.62,
+   "feed_distr_per_100_tractors": 4.43,
+   "frontline": 4,
+   "members": "Івано-Франківська, Вінницька, Житомирська, Закарпатська, Київська, Львівська, Рівненська, Сумська, Харківська, Херсонська, Хмельницька, Черкаська, Чернігівська"
+  },
+  {
+   "cluster": 3,
+   "regions": 8,
+   "enterprises": 15415.0,
+   "ROBOTICS": 3.03,
+   "MAC_ROB_PPP": 2.31,
+   "BAND_SPRAY_PPP": 1.03,
+   "VAR_RATE_TECH": 1.0,
+   "PREC_MON_CROPS": 2.47,
+   "SOIL_ANALYSIS": 0.73,
+   "MON_ANIMALS": 0.29,
+   "AUTO_FEED_SYS": 0.57,
+   "AUTO_REG_CLIMATE": 0.47,
+   "MILK_ROBOTS": 0.07,
+   "large_1000ha_pct": 12.35,
+   "tractors_per_ent": 3.3,
+   "feed_distr_per_100_tractors": 2.12,
+   "frontline": 4,
+   "members": "Волинська, Дніпропетровська, Донецька, Запорізька, Кіровоградська, Миколаївська, Одеська, Полтавська"
+  }
+ ]
+}

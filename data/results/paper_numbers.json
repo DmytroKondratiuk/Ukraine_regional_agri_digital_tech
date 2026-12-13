@@ -1,0 +1,1322 @@
+{
+ "note": "Numbers quoted in the text of the paper (Ukrainian draft of 15 Dec 2026) and where they are in results.json. Tolerance = half a unit of the last digit shown in the paper.",
+ "numbers": [
+  {
+   "what": "Share of enterprises using precision-farming robotics, 23 oblasts, %",
+   "value": 3.89,
+   "tol": 0.005000001,
+   "path": [
+    "coverage_23_vs_national",
+    "ROBOTICS",
+    "share23"
+   ]
+  },
+  {
+   "what": "Precision crop monitoring share, %",
+   "value": 2.88,
+   "tol": 0.005000001,
+   "path": [
+    "coverage_23_vs_national",
+    "PREC_MON_CROPS",
+    "share23"
+   ]
+  },
+  {
+   "what": "Plant-protection robotics share, %",
+   "value": 2.98,
+   "tol": 0.005000001,
+   "path": [
+    "coverage_23_vs_national",
+    "MAC_ROB_PPP",
+    "share23"
+   ]
+  },
+  {
+   "what": "Milking robots share, %",
+   "value": 0.24,
+   "tol": 0.005000001,
+   "path": [
+    "coverage_23_vs_national",
+    "MILK_ROBOTS",
+    "share23"
+   ]
+  },
+  {
+   "what": "Automatic feeding share, %",
+   "value": 1.2,
+   "tol": 0.005000001,
+   "path": [
+    "coverage_23_vs_national",
+    "AUTO_FEED_SYS",
+    "share23"
+   ]
+  },
+  {
+   "what": "Robotics: minimum oblast share (Volynska), %",
+   "value": 1.68,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "ROBOTICS"
+    },
+    "min_pct"
+   ]
+  },
+  {
+   "what": "Robotics: maximum oblast share (Ternopilska), %",
+   "value": 6.92,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "ROBOTICS"
+    },
+    "max_pct"
+   ]
+  },
+  {
+   "what": "CV, precision crop monitoring (lowest crop CV)",
+   "value": 0.28,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "PREC_MON_CROPS"
+    },
+    "cv"
+   ]
+  },
+  {
+   "what": "CV, soil analysis (highest crop CV)",
+   "value": 0.52,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "SOIL_ANALYSIS"
+    },
+    "cv"
+   ]
+  },
+  {
+   "what": "CV, automatic feeding (lowest livestock CV)",
+   "value": 0.86,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "AUTO_FEED_SYS"
+    },
+    "cv"
+   ]
+  },
+  {
+   "what": "CV, milking robots (highest livestock CV)",
+   "value": 1.43,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "MILK_ROBOTS"
+    },
+    "cv"
+   ]
+  },
+  {
+   "what": "Gini, precision crop monitoring",
+   "value": 0.15,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "PREC_MON_CROPS"
+    },
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini, soil analysis",
+   "value": 0.28,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "SOIL_ANALYSIS"
+    },
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini, automatic feeding",
+   "value": 0.43,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "AUTO_FEED_SYS"
+    },
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini, milking robots",
+   "value": 0.54,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "MILK_ROBOTS"
+    },
+    "gini"
+   ]
+  },
+  {
+   "what": "Hoover index, plant-protection robotics (<= 0.11)",
+   "value": 0.108,
+   "tol": 0.0001,
+   "path": [
+    "inequality",
+    {
+     "tech": "MAC_ROB_PPP"
+    },
+    "hoover"
+   ]
+  },
+  {
+   "what": "Hoover index, robotics",
+   "value": 0.095,
+   "tol": 0.000500001,
+   "path": [
+    "inequality",
+    {
+     "tech": "ROBOTICS"
+    },
+    "hoover"
+   ]
+  },
+  {
+   "what": "Hoover index, milking robots (max of livestock)",
+   "value": 0.42,
+   "tol": 0.005000001,
+   "path": [
+    "inequality",
+    {
+     "tech": "MILK_ROBOTS"
+    },
+    "hoover"
+   ]
+  },
+  {
+   "what": "Top-5 oblasts' share of enterprises",
+   "value": 0.48,
+   "tol": 0.005000001,
+   "path": [
+    "top5_enterprises_share"
+   ]
+  },
+  {
+   "what": "Gini with c = 3, automatic feeding",
+   "value": 0.39,
+   "tol": 0.005000001,
+   "path": [
+    "inequality_sensitivity_c",
+    "3",
+    "AUTO_FEED_SYS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini with c = 3, milking robots",
+   "value": 0.47,
+   "tol": 0.005000001,
+   "path": [
+    "inequality_sensitivity_c",
+    "3",
+    "MILK_ROBOTS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Farms' share of enterprises with land, %",
+   "value": 65.9,
+   "tol": 0.050000001,
+   "path": [
+    "farms_share_of_enterprises_23"
+   ]
+  },
+  {
+   "what": "Robotics: farms, %",
+   "value": 3.23,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_23",
+    "ROBOTICS",
+    "farms_pct"
+   ]
+  },
+  {
+   "what": "Robotics: other enterprises, %",
+   "value": 5.16,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_23",
+    "ROBOTICS",
+    "other_pct"
+   ]
+  },
+  {
+   "what": "Variable-rate technology: farms, %",
+   "value": 0.8,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_23",
+    "VAR_RATE_TECH",
+    "farms_pct"
+   ]
+  },
+  {
+   "what": "Variable-rate technology: other enterprises, %",
+   "value": 2.17,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_23",
+    "VAR_RATE_TECH",
+    "other_pct"
+   ]
+  },
+  {
+   "what": "Variable-rate technology: ratio",
+   "value": 2.7,
+   "tol": 0.050000001,
+   "path": [
+    "farm_gap_23",
+    "VAR_RATE_TECH",
+    "ratio_other_to_farms"
+   ]
+  },
+  {
+   "what": "Soil analysis: farms, %",
+   "value": 0.73,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_23",
+    "SOIL_ANALYSIS",
+    "farms_pct"
+   ]
+  },
+  {
+   "what": "Soil analysis: other enterprises, %",
+   "value": 1.89,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_23",
+    "SOIL_ANALYSIS",
+    "other_pct"
+   ]
+  },
+  {
+   "what": "Soil analysis: ratio",
+   "value": 2.6,
+   "tol": 0.050000001,
+   "path": [
+    "farm_gap_23",
+    "SOIL_ANALYSIS",
+    "ratio_other_to_farms"
+   ]
+  },
+  {
+   "what": "Oblasts where farms lag behind",
+   "value": 22,
+   "tol": 0,
+   "path": [
+    "farm_gap_regions",
+    "regions_ratio_gt1"
+   ]
+  },
+  {
+   "what": "Median ratio other / farms",
+   "value": 1.71,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_regions",
+    "median_ratio"
+   ]
+  },
+  {
+   "what": "Largest gap (Zhytomyrska)",
+   "value": 3.4,
+   "tol": 0.050000001,
+   "path": [
+    "farm_gap_regions",
+    "max"
+   ]
+  },
+  {
+   "what": "Exception (Ivano-Frankivska)",
+   "value": 0.75,
+   "tol": 0.005000001,
+   "path": [
+    "farm_gap_regions",
+    "min"
+   ]
+  },
+  {
+   "what": "Silhouette, two clusters",
+   "value": 0.47,
+   "tol": 0.005000001,
+   "path": [
+    "cluster_diagnostics",
+    "9tech_k2",
+    "silhouette"
+   ]
+  },
+  {
+   "what": "Median ARI of two clusters under random c allocation",
+   "value": 0.17,
+   "tol": 0.005000001,
+   "path": [
+    "cluster_diagnostics",
+    "9tech_k2",
+    "ari_mc_median"
+   ]
+  },
+  {
+   "what": "Silhouette, three clusters",
+   "value": 0.28,
+   "tol": 0.005000001,
+   "path": [
+    "cluster_diagnostics",
+    "9tech_k3",
+    "silhouette"
+   ]
+  },
+  {
+   "what": "Median ARI of three clusters under random c allocation",
+   "value": 0.84,
+   "tol": 0.005000001,
+   "path": [
+    "ari_mc_c_allocation",
+    "median"
+   ]
+  },
+  {
+   "what": "Median ARI, leave one technology out",
+   "value": 0.7,
+   "tol": 0.005000001,
+   "path": [
+    "ari_leave_one_tech_out",
+    "median"
+   ]
+  },
+  {
+   "what": "Bootstrap co-clustering within clusters",
+   "value": 0.78,
+   "tol": 0.005000001,
+   "path": [
+    "bootstrap_coclustering_within_mean"
+   ]
+  },
+  {
+   "what": "Spearman: crop index ~ share of enterprises >= 1000 ha",
+   "value": 0.07,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "large_1000ha_pct"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "Spearman: crop index ~ tractors per enterprise",
+   "value": 0.29,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "tractors_per_ent"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "Spearman: crop index ~ share of tractors > 100 hp",
+   "value": 0.25,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "tractors_100hp_pct"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "Spearman: crop index ~ share of farms",
+   "value": -0.41,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "farms_pct"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "p: crop index ~ share of farms",
+   "value": 0.051,
+   "tol": 0.000500001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "farms_pct"
+    },
+    "p"
+   ]
+  },
+  {
+   "what": "Spearman: livestock index ~ feed distributors per 100 tractors",
+   "value": 0.57,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "feed_distr_per_100_tractors"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "Spearman: livestock index ~ labour productivity",
+   "value": 0.51,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "labour_prod_2025"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "Spearman: livestock index ~ capital investment per enterprise",
+   "value": 0.55,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "capinv_per_ent_2023_25"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "q (BH): livestock index ~ labour productivity (< 0.04)",
+   "value": 0.0369,
+   "tol": 0.003,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "labour_prod_2025"
+    },
+    "q_bh"
+   ]
+  },
+  {
+   "what": "Partial: livestock index ~ investment | livestock orientation",
+   "value": 0.26,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "live~capinv|feed",
+    "r_partial"
+   ]
+  },
+  {
+   "what": "p of that partial correlation",
+   "value": 0.28,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "live~capinv|feed",
+    "p"
+   ]
+  },
+  {
+   "what": "Median livestock index, frontline oblasts",
+   "value": 0.82,
+   "tol": 0.005000001,
+   "path": [
+    "frontline_test",
+    "live_index",
+    "frontline_median"
+   ]
+  },
+  {
+   "what": "Median livestock index, other oblasts",
+   "value": 1.39,
+   "tol": 0.005000001,
+   "path": [
+    "frontline_test",
+    "live_index",
+    "rear_median"
+   ]
+  },
+  {
+   "what": "Mann-Whitney p, livestock index",
+   "value": 0.04,
+   "tol": 0.005000001,
+   "path": [
+    "frontline_test",
+    "live_index",
+    "p"
+   ]
+  },
+  {
+   "what": "Median crop index, frontline oblasts",
+   "value": 1.03,
+   "tol": 0.005000001,
+   "path": [
+    "frontline_test",
+    "crop_index",
+    "frontline_median"
+   ]
+  },
+  {
+   "what": "Median crop index, other oblasts",
+   "value": 1.06,
+   "tol": 0.005000001,
+   "path": [
+    "frontline_test",
+    "crop_index",
+    "rear_median"
+   ]
+  },
+  {
+   "what": "Mann-Whitney p, crop index",
+   "value": 0.47,
+   "tol": 0.005000001,
+   "path": [
+    "frontline_test",
+    "crop_index",
+    "p"
+   ]
+  },
+  {
+   "what": "Mann-Whitney p, livestock index, without Chernihivska",
+   "value": 0.008,
+   "tol": 0.000500001,
+   "path": [
+    "frontline_test",
+    "live_index",
+    "p_without_chernihiv"
+   ]
+  },
+  {
+   "what": "Spearman: livestock index ~ war intensity",
+   "value": -0.4,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "war_intensity"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.06,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "war_intensity"
+    },
+    "p"
+   ]
+  },
+  {
+   "what": "BH q of that correlation",
+   "value": 0.13,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "live_index",
+     "x": "war_intensity"
+    },
+    "q_bh"
+   ]
+  },
+  {
+   "what": "Spearman: war intensity ~ livestock orientation",
+   "value": -0.26,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "war~feed",
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.23,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "war~feed",
+    "p"
+   ]
+  },
+  {
+   "what": "Partial: livestock index ~ war intensity | livestock orientation",
+   "value": -0.29,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "live~war|feed",
+    "r_partial"
+   ]
+  },
+  {
+   "what": "p of that partial correlation",
+   "value": 0.2,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "live~war|feed",
+    "p"
+   ]
+  },
+  {
+   "what": "Partial: livestock index ~ livestock orientation | war intensity",
+   "value": 0.52,
+   "tol": 0.005000001,
+   "path": [
+    "partial",
+    "live~feed|war",
+    "r_partial"
+   ]
+  },
+  {
+   "what": "p of that partial correlation",
+   "value": 0.015,
+   "tol": 0.000500001,
+   "path": [
+    "partial",
+    "live~feed|war",
+    "p"
+   ]
+  },
+  {
+   "what": "Gini, livestock denominator, animal monitoring",
+   "value": 0.31,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "MON_ANIMALS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini, livestock denominator, automatic feeding",
+   "value": 0.29,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "AUTO_FEED_SYS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini, livestock denominator, climate control",
+   "value": 0.31,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "AUTO_REG_CLIMATE",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini, livestock denominator, milking robots",
+   "value": 0.53,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "MILK_ROBOTS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Livestock enterprises as % of enterprises with land, min",
+   "value": 2.0,
+   "tol": 0.05,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "livestock_ent_pct_of_land_ent",
+    "min"
+   ]
+  },
+  {
+   "what": "Livestock enterprises as % of enterprises with land, max",
+   "value": 29.8,
+   "tol": 0.05,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "livestock_ent_pct_of_land_ent",
+    "max"
+   ]
+  },
+  {
+   "what": "Spearman: alternative vs main livestock index",
+   "value": 0.43,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_alt_vs_main"
+   ]
+  },
+  {
+   "what": "Alternative livestock index ~ livestock orientation",
+   "value": 0.51,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_feed_distr_per_100_tractors",
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.02,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_feed_distr_per_100_tractors",
+    "p"
+   ]
+  },
+  {
+   "what": "Alternative index, median frontline",
+   "value": 0.86,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "frontline_median"
+   ]
+  },
+  {
+   "what": "Alternative index, median rear",
+   "value": 0.87,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "rear_median"
+   ]
+  },
+  {
+   "what": "Alternative index, Mann-Whitney p",
+   "value": 0.68,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "p"
+   ]
+  },
+  {
+   "what": "Main livestock index on the same 21 oblasts, Mann-Whitney p",
+   "value": 0.08,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "main_index_same_21_p"
+   ]
+  },
+  {
+   "what": "Alternative index ~ war intensity",
+   "value": 0.12,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_war_intensity",
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.62,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_war_intensity",
+    "p"
+   ]
+  },
+  {
+   "what": "Crop index ~ livestock orientation",
+   "value": 0.44,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "feed_distr_per_100_tractors"
+    },
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.04,
+   "tol": 0.005000001,
+   "path": [
+    "correlations",
+    {
+     "y": "crop_index",
+     "x": "feed_distr_per_100_tractors"
+    },
+    "p"
+   ]
+  },
+  {
+   "what": "ARI Ward vs k-means",
+   "value": 0.59,
+   "tol": 0.005000001,
+   "path": [
+    "ari_ward_vs_kmeans"
+   ]
+  },
+  {
+   "what": "ARI leave-one-tech-out, minimum",
+   "value": 0.35,
+   "tol": 0.005000001,
+   "path": [
+    "ari_leave_one_tech_out",
+    "min"
+   ]
+  },
+  {
+   "what": "ARI random allocation of c, 10th percentile",
+   "value": 0.28,
+   "tol": 0.005000001,
+   "path": [
+    "ari_mc_c_allocation",
+    "p10"
+   ]
+  },
+  {
+   "what": "Main livestock index on 21 oblasts, median frontline",
+   "value": 0.65,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "main_index_same_21_frontline_median"
+   ]
+  },
+  {
+   "what": "Main livestock index on 21 oblasts, median rear",
+   "value": 1.39,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "main_index_same_21_rear_median"
+   ]
+  },
+  {
+   "what": "Crop CV on 21 oblasts, robotics",
+   "value": 0.3,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "crop_cv_same_21",
+    "ROBOTICS"
+   ]
+  },
+  {
+   "what": "Crop CV on 21 oblasts, crop monitoring (min)",
+   "value": 0.28,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "crop_cv_same_21",
+    "PREC_MON_CROPS"
+   ]
+  },
+  {
+   "what": "Crop CV on 21 oblasts, soil analysis (max)",
+   "value": 0.52,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "crop_cv_same_21",
+    "SOIL_ANALYSIS"
+   ]
+  },
+  {
+   "what": "Alternative index ~ capital investment",
+   "value": 0.07,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_capinv_per_ent_2023_25",
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.79,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_capinv_per_ent_2023_25",
+    "p"
+   ]
+  },
+  {
+   "what": "Alternative index ~ labour productivity",
+   "value": 0.42,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_labour_prod_2025",
+    "rho"
+   ]
+  },
+  {
+   "what": "p of that correlation",
+   "value": 0.06,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "rho_labour_prod_2025",
+    "p"
+   ]
+  },
+  {
+   "what": "Alternative CV, animal monitoring (max)",
+   "value": 0.74,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "MON_ANIMALS",
+    "cv"
+   ]
+  },
+  {
+   "what": "Alternative CV, automatic feeding (min)",
+   "value": 0.59,
+   "tol": 0.005000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "AUTO_FEED_SYS",
+    "cv"
+   ]
+  },
+  {
+   "what": "Gini at c=1, animal monitoring (livestock min)",
+   "value": 0.44,
+   "tol": 0.005000001,
+   "path": [
+    "inequality_sensitivity_c",
+    "1",
+    "MON_ANIMALS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini at c=1, milking robots (livestock max)",
+   "value": 0.51,
+   "tol": 0.005000001,
+   "path": [
+    "inequality_sensitivity_c",
+    "1",
+    "MILK_ROBOTS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini at c=1, crop monitoring (crop min)",
+   "value": 0.15,
+   "tol": 0.005000001,
+   "path": [
+    "inequality_sensitivity_c",
+    "1",
+    "PREC_MON_CROPS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini at c=1, soil analysis (crop max)",
+   "value": 0.31,
+   "tol": 0.005000001,
+   "path": [
+    "inequality_sensitivity_c",
+    "1",
+    "SOIL_ANALYSIS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Livestock enterprises as % of enterprises with land, median of frontline oblasts",
+   "value": 4.9,
+   "tol": 0.050000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "livestock_ent_pct_frontline_median"
+   ]
+  },
+  {
+   "what": "Livestock enterprises as % of enterprises with land, median of other oblasts",
+   "value": 11.0,
+   "tol": 0.050000001,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "livestock_ent_pct_rear_median"
+   ]
+  },
+  {
+   "what": "Frontline oblasts in the 21-oblast test",
+   "value": 6,
+   "tol": 0,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "frontline_test",
+    "n_front"
+   ]
+  },
+  {
+   "what": "Alternative CV, milking robots",
+   "value": 1.3,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "livestock_denominator_sensitivity",
+    "tech",
+    "MILK_ROBOTS",
+    "cv"
+   ]
+  },
+  {
+   "what": "Gini with c = 3, crop monitoring (crop min)",
+   "value": 0.15,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "inequality_sensitivity_c",
+    "3",
+    "PREC_MON_CROPS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Gini with c = 3, soil analysis (crop max)",
+   "value": 0.26,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "inequality_sensitivity_c",
+    "3",
+    "SOIL_ANALYSIS",
+    "gini"
+   ]
+  },
+  {
+   "what": "Oblasts where precision-farming robotics has the highest share",
+   "value": 18,
+   "tol": 0,
+   "path": [
+    "oblasts_where_tech_leads",
+    "ROBOTICS"
+   ]
+  },
+  {
+   "what": "Bootstrap membership stability, Chernivetska",
+   "value": 1.0,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "cluster_member_stability",
+    "Чернівецька"
+   ]
+  },
+  {
+   "what": "Bootstrap membership stability, Ternopilska",
+   "value": 1.0,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "cluster_member_stability",
+    "Тернопільська"
+   ]
+  },
+  {
+   "what": "Bootstrap membership stability, Odeska, lowest of the six core oblasts",
+   "value": 0.9,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "cluster_member_stability",
+    "Одеська"
+   ]
+  },
+  {
+   "what": "Bootstrap membership stability, Kirovohradska, highest of the six core oblasts",
+   "value": 0.93,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "cluster_member_stability",
+    "Кіровоградська"
+   ]
+  },
+  {
+   "what": "Bootstrap membership stability, Lvivska",
+   "value": 0.51,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "cluster_member_stability",
+    "Львівська"
+   ]
+  },
+  {
+   "what": "Bootstrap membership stability, Sumska",
+   "value": 0.57,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "cluster_member_stability",
+    "Сумська"
+   ]
+  },
+  {
+   "what": "Cluster 1 median share, robotics, %",
+   "value": 6.38,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 1
+    },
+    "ROBOTICS"
+   ]
+  },
+  {
+   "what": "Cluster 2 median share, robotics, %",
+   "value": 4.44,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 2
+    },
+    "ROBOTICS"
+   ]
+  },
+  {
+   "what": "Cluster 3 median share, robotics, %",
+   "value": 3.03,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 3
+    },
+    "ROBOTICS"
+   ]
+  },
+  {
+   "what": "Cluster 1 median share, automatic feeding, %",
+   "value": 4.64,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 1
+    },
+    "AUTO_FEED_SYS"
+   ]
+  },
+  {
+   "what": "Cluster 2 median share, automatic feeding, %",
+   "value": 1.49,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 2
+    },
+    "AUTO_FEED_SYS"
+   ]
+  },
+  {
+   "what": "Cluster 3 median share, automatic feeding, %",
+   "value": 0.57,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 3
+    },
+    "AUTO_FEED_SYS"
+   ]
+  },
+  {
+   "what": "Cluster 1 median share, variable-rate technology, %",
+   "value": 2.89,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 1
+    },
+    "VAR_RATE_TECH"
+   ]
+  },
+  {
+   "what": "Cluster 2 median share, variable-rate technology, %",
+   "value": 1.45,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 2
+    },
+    "VAR_RATE_TECH"
+   ]
+  },
+  {
+   "what": "Cluster 3 median share, variable-rate technology, %",
+   "value": 1.0,
+   "tol": 0.0050000010000000004,
+   "path": [
+    "clusters",
+    {
+     "cluster": 3
+    },
+    "VAR_RATE_TECH"
+   ]
+  }
+ ]
+}
