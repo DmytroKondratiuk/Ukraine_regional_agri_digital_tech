@@ -1,0 +1,561 @@
+year,technology_code,technology_label_uk,technology_label_en,farm_type_code,farm_type_label_uk,region_level,region_code,region_label_uk,value,obs_flag
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,367.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,354.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,420.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,911.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,74.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,198.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,888.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,1193.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,349.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,national,UA00000000000000000,Україна,391.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,22.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,23.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,34.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,81.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,10.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,14.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,67.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,101.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,33.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA05000000000010236,Вінницька,36.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,14.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,12.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,12.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,6.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,13.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,12.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,14.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA07000000000024379,Волинська,5.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,18.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,18.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,35.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,90.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,11.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,85.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,127.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,17.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA12000000000090473,Дніпропетровська,36.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,5.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,6.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,8.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,7.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA14000000000091971,Донецька,5.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,15.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,15.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,29.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,10.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,26.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,33.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,9.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA18000000000041385,Житомирська,8.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,4.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,5.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,4.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA21000000000011690,Закарпатська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,4.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,9.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,15.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,12.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA23000000000064947,Запорізька,5.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,9.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,9.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,7.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,21.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,5.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,16.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,25.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,6.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA26000000000069363,Івано-Франківська,4.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,24.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,21.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,24.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,59.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,4.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,17.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,62.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,79.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,32.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA32000000000030281,Київська,31.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,19.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,13.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,36.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,83.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,6.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,8.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,84.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,104.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,26.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA35000000000016081,Кіровоградська,28.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA44000000000018893,Луганська,,0
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,51.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,47.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,20.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,44.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,4.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,13.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,30.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,53.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,17.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA46000000000026241,Львівська,20.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,10.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,7.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,30.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,60.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,7.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,58.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,85.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,14.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA48000000000039575,Миколаївська,15.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,6.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,6.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,32.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,54.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,49.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,68.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,34.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA51000000000030770,Одеська,19.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,18.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,14.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,24.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,56.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,10.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,61.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,81.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,19.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA53000000000028050,Полтавська,33.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,13.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,16.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,5.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,13.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,8.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,13.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,19.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,5.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA56000000000066151,Рівненська,7.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,10.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,9.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,15.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,37.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,5.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,4.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,35.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,44.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,10.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA59000000000057109,Сумська,17.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,36.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,34.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,20.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,45.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,5.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,19.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,34.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,54.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,19.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA61000000000060328,Тернопільська,20.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,19.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,12.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,30.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,44.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,6.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,9.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,45.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,66.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,14.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA63000000000041885,Харківська,18.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,4.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,8.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,4.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,10.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA65000000000030969,Херсонська,5.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,19.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,23.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,22.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,48.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,10.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,35.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,60.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,18.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA68000000000099709,Хмельницька,17.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,18.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,24.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,23.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,42.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,9.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,11.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,49.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,57.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,15.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA71000000000010357,Черкаська,16.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,16.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,18.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,13.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,18.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,9.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,14.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,19.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,20.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,11.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA73000000000044923,Чернівецька,11.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,18.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,22.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,22.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,35.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,6.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,12.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,55.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,53.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,21.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA74000000000025378,Чернігівська,26.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,6.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,6.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,9.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,13.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,4.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,20.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,19.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,8.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA80000000000093317,Київ,8.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,ENTERPRISES,Підприємства,oblast,UA85000000000065278,Севастополь,,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,78.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,68.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,220.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,494.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,28.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,40.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,414.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,643.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,147.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,national,UA00000000000000000,Україна,161.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA01000000000013043,Автономна Республіка Крим,,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,8.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,7.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,22.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,50.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,5.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,33.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,65.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,16.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA05000000000010236,Вінницька,17.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,8.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,8.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,5.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA07000000000024379,Волинська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,4.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,21.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,59.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,45.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,81.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,4.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA12000000000090473,Дніпропетровська,23.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,4.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,6.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA14000000000091971,Донецька,4.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,5.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,7.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,7.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA18000000000041385,Житомирська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,4.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA21000000000011690,Закарпатська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,5.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,9.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,7.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA23000000000064947,Запорізька,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,5.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,19.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,9.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,20.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,4.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA26000000000069363,Івано-Франківська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,13.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,28.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,30.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,41.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,18.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA32000000000030281,Київська,15.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,5.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,4.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,23.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,49.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,44.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,65.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,13.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA35000000000016081,Кіровоградська,9.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA44000000000018893,Луганська,,0
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,14.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,13.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,5.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,20.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,12.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,23.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA46000000000026241,Львівська,6.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,20.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,43.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,37.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,58.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,12.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA48000000000039575,Миколаївська,9.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,16.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,28.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,24.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,32.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,17.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA51000000000030770,Одеська,8.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,4.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,12.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,33.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,28.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,45.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,9.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA53000000000028050,Полтавська,14.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,5.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,4.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,7.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA56000000000066151,Рівненська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,5.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,4.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,6.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,20.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,12.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,23.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA59000000000057109,Сумська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,5.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,7.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,21.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,16.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,24.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,6.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA61000000000060328,Тернопільська,5.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,15.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,20.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,20.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,29.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,6.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA63000000000041885,Харківська,7.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,4.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA65000000000030969,Херсонська,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,5.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,6.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,11.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,26.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,18.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,32.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,9.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA68000000000099709,Хмельницька,8.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,11.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,23.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,25.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,32.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,8.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA71000000000010357,Черкаська,6.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,6.0,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,6.0,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,8.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,8.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,6.0,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,6.0,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,8.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,9.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,6.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA73000000000044923,Чернівецька,8.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,12.0,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,15.0,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,18.0,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,24.0,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,6.0,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA74000000000025378,Чернігівська,11.0,
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,0
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA80000000000093317,Київ,,c
+2025,AUTO_FEED_SYS,Автоматичні системи годування,Automatic feeding systems,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,AUTO_REG_CLIMATE,Автоматичне регулювання клімату в приміщенні для тварин,Automatic regulation of barn climate,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,BAND_SPRAY_PPP,Стрічкове розпилення засобів захисту рослин,Band spraying of plant protection products,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,MAC_ROB_PPP,Робототехніка для засобів захисту рослин,Robotics for plant protection products,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,MILK_ROBOTS,Доїльна робототехніка,Milking robots,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,MON_ANIMALS,Засоби моніторингу благополуччя та здоров’я тварин,Welfare and health monitoring of animals,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,PREC_MON_CROPS,Техніка для моніторингу посівів,Precision monitoring of crops,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,ROBOTICS,Робототехніка для точного землеробства,Robotics,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,SOIL_ANALYSIS,Обладнання для аналізу ґрунту,Soil analysis,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
+2025,VAR_RATE_TECH,Технологія змінних норм,Variable rate techniques,PRIVATE,Фермерські господарства,oblast,UA85000000000065278,Севастополь,,
