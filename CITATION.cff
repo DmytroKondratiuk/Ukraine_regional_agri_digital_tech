@@ -1,0 +1,48 @@
+# Citation metadata (Citation File Format 1.2.0). GitHub shows a "Cite this repository" button from this file.
+cff-version: 1.2.0
+message: "If you use these data, scripts or the workbook, please cite the paper (preferred-citation) and this package."
+type: dataset
+title: "Regional differentiation of digital technologies in Ukrainian agricultural enterprises: replication package"
+abstract: >-
+  Replication package for the paper "Regional differentiation of digital technologies in Ukrainian agricultural
+  enterprises". It contains the original API responses of the State Statistics Service of Ukraine (2025 data on
+  enterprises using ten types of innovative equipment and technologies, enterprises with agricultural land by
+  land-size group, machinery stock, labour productivity and capital investment), the Python scripts that reproduce
+  every number, table and figure of the paper (estimated shares, location quotients, coefficient of variation,
+  Gini and Hoover indices, Ward clustering with stability checks, Spearman and partial rank correlations,
+  Mann-Whitney and Wilcoxon tests), and an Excel workbook in which the derived indicators are live formulas.
+authors:
+  - family-names: Kondratiuk
+    given-names: Dmytro
+    orcid: "https://orcid.org/0009-0004-7220-3568"
+    email: k-d-m@ukr.net
+    affiliation: "Polissia National University, Zhytomyr, Ukraine"
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/DmytroKondratiuk/ukraine_regional_agri_digital_tech"
+# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+keywords:
+  - precision agriculture
+  - precision livestock farming
+  - digital technologies
+  - regional disparities
+  - Ukraine
+  - location quotient
+  - cluster analysis
+  - official statistics
+  - replication package
+references:
+  - type: data
+    title: "Availability of agricultural machinery; areas, gross harvests and yields of agricultural crops; labour productivity in agricultural enterprises; capital investment (DF_AGR_MACHINERY_AVAILABILITY, DF_AREA_HARVESTS_CROP_YIELD_A, DF_LABOR_PRODUCTIVITY_AGRICULTURAL_ENTERPRISES, DF_CAPITAL_INVESTMENTS_A)"
+    authors:
+      - name: State Statistics Service of Ukraine
+    year: 2026
+preferred-citation:
+  type: article
+  title: "Regional differentiation of digital technologies in Ukrainian agricultural enterprises"
+  authors:
+    - family-names: Kondratiuk
+      given-names: Dmytro
+      orcid: "https://orcid.org/0009-0004-7220-3568"
