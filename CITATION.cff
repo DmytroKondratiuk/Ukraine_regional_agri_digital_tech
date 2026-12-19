@@ -17,10 +17,10 @@ authors:
     orcid: "https://orcid.org/0009-0004-7220-3568"
     email: k-d-m@ukr.net
     affiliation: "Polissia National University, Zhytomyr, Ukraine"
-version: 1.0.0
+version: 1.0.1
 license: CC-BY-4.0   # data, figures, workbook; code in scripts/ is MIT (see LICENSE)
 repository-code: "https://github.com/DmytroKondratiuk/Ukraine_regional_agri_digital_tech"
-# doi: "10.5281/zenodo.XXXXXXX"   # add after the first Zenodo release
+doi: "10.5281/zenodo.25556911"   # concept DOI (all versions)
 keywords:
   - precision agriculture
   - precision livestock farming
