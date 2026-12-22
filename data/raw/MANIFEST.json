@@ -1,0 +1,80 @@
+{
+ "source": "State Statistics Service of Ukraine (Derzhstat), SDMX 3.0 API, agency SSSU",
+ "files": [
+  {
+   "file": "DF_AGR_MACHINERY_AVAILABILITY.csv.zip",
+   "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_AGR_MACHINERY_AVAILABILITY/~/*",
+   "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+   "downloaded": "2026-10-09",
+   "bytes": 1317258,
+   "sha256": "06a4bfb4d3b84f4ebdf0d75f2953740b819f9422eb778dc41133cd09fa5921dc",
+   "note": "zip -9 of the API response DF_AGR_MACHINERY_AVAILABILITY.csv (113.7 MB unpacked)"
+  },
+  {
+   "file": "DF_AGR_MACHINERY_AVAILABILITY_labels.json",
+   "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/structure/dataflow/SSSU/DF_AGR_MACHINERY_AVAILABILITY/~?references=all&detail=full",
+   "accept_header": null,
+   "downloaded": "2026-10-09",
+   "bytes": 38873,
+   "sha256": "8efd49f17f5ff4286a60962964a6f645a9c6a4b98b1656ca47465ce6a26fb9d3",
+   "note": "derived from the dataflow structure at this URL: Ukrainian/English labels of the codes present in the data"
+  },
+  {
+   "file": "DF_AREA_HARVESTS_CROP_YIELD_A_NMBR_ENTERPRISE.csv",
+   "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_AREA_HARVESTS_CROP_YIELD_A/~/NMBR_ENTERPRISE.*.*.*.*.*.*.*.*",
+   "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+   "downloaded": "2026-10-09",
+   "bytes": 7461261,
+   "sha256": "2f9b50f92a9189aab3d2c781a7ca7be4cb68751becfb1eafc6c752063e4f4479",
+   "note": "API response"
+  },
+  {
+   "file": "DF_CAPITAL_INVESTMENTS_A_NACE_01.csv",
+   "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_CAPITAL_INVESTMENTS_A/~/*.*.*.*.*.01.*.*",
+   "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+   "downloaded": "2026-10-09",
+   "bytes": 538375,
+   "sha256": "a0e3860401272e5e23997ee2089267392a0305ecbb6d353f05c25ba665f2c25e",
+   "note": "API response"
+  },
+  {
+   "file": "DF_LABOR_PRODUCTIVITY_AGRICULTURAL_ENTERPRISES.csv",
+   "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_LABOR_PRODUCTIVITY_AGRICULTURAL_ENTERPRISES/~/*",
+   "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+   "downloaded": "2026-10-09",
+   "bytes": 783138,
+   "sha256": "1148050361d2006db0ea90b8bcc7684f31d05d6de2645131841d0cce4b269e65",
+   "note": "API response"
+  },
+  {
+   "file": "perelik-nakaz-1151-vid-15-lypnja-2025.pdf",
+   "url": "provided by the author (official publication of the Ministry for Development of Communities and Territories of Ukraine)",
+   "bytes": 2800458,
+   "sha256": "071d8b4753201e1cce1438c5919e50116475cce56936a2dc0499e820d0040087",
+   "note": "List of territories of hostilities / temporarily occupied, Order No. 376 of 28.02.2025 as amended by Order No. 1151 of 15.07.2025"
+  },
+  {
+   "file": "kodifikator-21-07-2025.xlsx",
+   "url": "https://mindev.gov.ua/storage/app/sites/1/uploaded-files/kodifikator-21-07-2025.xlsx",
+   "bytes": 1483539,
+   "sha256": "91b1c9c8ff29a6c99b474b138daf1c89e1fb9b12cb00e73a18f96bcec633b628",
+   "note": "KATOTTG codifier of administrative-territorial units, version of 21.07.2025; downloaded 2026-12-12"
+  },
+  {
+   "file": "perelik_376_1151.csv",
+   "url": "derived: scripts/build_security_groups.py --pdf",
+   "bytes": 539091,
+   "sha256": "a2e6c3614ca7c2b6f755edaaba9f3855b31802b32f452d724877cdf4dceec2c3",
+   "note": "one row per listed unit, extracted from the PDF above (kept so that the PDF parser is not needed)"
+  },
+  {
+   "file": "DF_STOCKBREEDING_FODDER_A_NMBR_ENTERPRISE.csv",
+   "url": "https://stat.gov.ua/sdmx/workspaces/default:integration/registry/sdmx/3.0/data/dataflow/SSSU/DF_STOCKBREEDING_FODDER_A/~/NMBR_ENTERPRISE.*.*.*.*.*.*.*.*.A",
+   "accept_header": "application/vnd.sdmx.data+csv;version=2.0.0",
+   "downloaded": "2026-12-12",
+   "bytes": 8885752,
+   "sha256": "3d7a500965fe3dbc7b0420d7a271810ed74ab3c45989fbba0d81eb7eb96b2772",
+   "note": "number of enterprises keeping farm animals (livestock survey); the full dataflow cannot be downloaded in one request, so only NMBR_ENTERPRISE is kept"
+  }
+ ]
+}
