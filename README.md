@@ -1,6 +1,6 @@
 # Regional differentiation of digital technologies in Ukrainian agricultural enterprises
 
-<!-- DOI badge: add after the first Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25556911.svg)](https://doi.org/10.5281/zenodo.25556911)
 
 **English** | [Українська](README.uk.md)
 
@@ -87,4 +87,4 @@ The Python code in `scripts/` was written with the assistance of Claude (Anthrop
 - Derived data (`data/source/`, `data/results/`), figures and the Excel workbook: CC BY 4.0, see `LICENSE-DATA.md`.
 - `data/raw/`: official statistics of the State Statistics Service of Ukraine and the official list of territories of hostilities, redistributed unchanged under the terms of their publishers.
 
-Please cite the paper and this package (see `CITATION.cff`).
+Please cite the paper and this package: https://doi.org/10.5281/zenodo.25556911 (see `CITATION.cff`).
